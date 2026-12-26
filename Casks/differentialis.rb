@@ -1,6 +1,6 @@
 cask "differentialis" do
-  version "0.8.0"
-  sha256 "9217bde4e9e7bfb797bced0074074531fea9b108f6062d52909540a23a7d3b46"
+  version "0.9.0"
+  sha256 "078add08302f1ad9d8368a236c7835310b70776b1a0f98f30e9a7afd2009c771"
 
   url "https://github.com/yennster/differentialis/releases/download/v#{version}/Differentialis-#{version}.dmg"
   name "Differentialis"
